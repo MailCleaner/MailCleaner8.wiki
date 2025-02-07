@@ -9,25 +9,25 @@ https://localhost:5132/mailcleaner.wsdl
 https://localhost:5132/soap/index.php?wsdl
 ```
 
-By default, the SOAP interface is only available from localhost, but this can be opened up by adding rules to the [firewall](https://github.com/MailCleaner/MailCleaner/wiki/MailCleaner-Firewall).
+By default, the SOAP interface is only available from localhost, but this can be opened up by adding IPs/Networks to Configuration->Services->API.
 
-The code for these endpoints serve as the documentation documentation, as directed below:
+The code for these endpoints serve as the documentation, as directed below:
 
-### `https://localhost:5132/mailcleaner.wsdl`
+### `http://localhost:5132/mailcleaner.wsdl`
 
 Listing of the functions
 
 ```
-/www/soap/mailcleaner.php
+/usr/mailcleaner/www/soap/mailcleaner.php
 ```
 
 Definition of the functions
 
 ```
-/www/soap/htdocs/parts/*.php 
+/usr/mailcleaner/www/soap/htdocs/parts/*.php 
 ```
 
-### `https://localhost:5132/soap/index.php?wsdl`
+### `http://localhost:5132/soap/index.php?wsdl`
 
 Listing of the functions
 
